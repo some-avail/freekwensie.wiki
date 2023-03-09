@@ -6,8 +6,7 @@ Freekwensie (fkw) thanks its name to the important function of counting word-fre
 
 Before, FKW listed only words with lenghth >= 7 to avoid the most used noise-words, but now a noise-words-list can be generated and used to prevent them from showing up in the freq-lists. The lenghth is >= 3 from now on.
 
-To set up noise-words, click on the button in top-right.
-
+To set up noise-words, click on the button in top-right. A new tab will open, named noisework. On the left you see list of source-files you use or create before you can go on.
 
 
 
