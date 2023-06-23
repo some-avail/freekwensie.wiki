@@ -18,8 +18,10 @@ The following values can be chosen:
 * Clip tailing -s, in which the last word-letter is clipped if it is an s, thus creating a grouping of singular and plural words for the English language.
 * L.case + clipping, in which both upper options are combined two create a single grouping.
 
-# Expert-boxes for special content
-Normally, the third column contains the content-list generated from the header-tag h1, h2, h3 etc. 
-To create an alternative content-list
+# Expert-boxes for special contents-listing
+Normally, the third column contains the contents-list generated from the header-tag h1, h2, h3 etc. However, some websites - like bibliotecapleyades.net - use alternative headers. There you can use as start-tag: size="4" and as end-tag: </font>
+To create an alternative contents-list you can enter custom-tags for start- and end-positions. 
+
+
 
 
