@@ -22,8 +22,8 @@ The following values can be chosen:
 Normally, the third column contains the contents-list generated from the header-tag h1, h2, h3 etc. However, some websites - like bibliotecapleyades.net - use alternative headers. To create an alternative contents-list you can enter custom-tags for start- and end-positions. 
 
 As an example we can take:
-[https://www.bibliotecapleyades.net/arqueologia/esp_baalbek_1.htm#Baalbek%20-%20A%20Colossal%20Enigma](https://www.bibliotecapleyades.net/arqueologia/esp_baalbek_1.htm#Baalbek%20-%20A%20Colossal%20Enigma)
+[https://www.bibliotecapleyades.net/esp_baalbek.htm](https://www.bibliotecapleyades.net/esp_baalbek.htm)
 
 There you can use as start-tag: `size="4"` and as end-tag: `</font>`
 
-After that, hit the profile-button, and the alternative headers are generated.
+After that, hit the profile-button, and the alternative headers are generated in the third column.
