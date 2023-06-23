@@ -9,6 +9,10 @@ The exclude-box holds substrings which are excluded from the list. The subs are 
 This translates as: Child-links with either sub1 OR sub2 OR sub3 will be excluded from the list.
 
 
+# Freqs: alternative frequency-counting
+The following values can be chosen:
+* Normal counting (default value) in which neither letter-case nor tailing characters are grouped.
+* All lower case in which all letters are converted to lower-case and thus a single grouping arises.
 
 
 
