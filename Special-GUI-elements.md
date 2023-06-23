@@ -19,9 +19,11 @@ The following values can be chosen:
 * L.case + clipping, in which both upper options are combined two create a single grouping.
 
 # Expert-boxes for special contents-listing
-Normally, the third column contains the contents-list generated from the header-tag h1, h2, h3 etc. However, some websites - like bibliotecapleyades.net - use alternative headers. There you can use as start-tag: `size="4"` and as end-tag: `</font>`
-To create an alternative contents-list you can enter custom-tags for start- and end-positions. 
+Normally, the third column contains the contents-list generated from the header-tag h1, h2, h3 etc. However, some websites - like bibliotecapleyades.net - use alternative headers. To create an alternative contents-list you can enter custom-tags for start- and end-positions. 
 
+As an example we can take:
+[https://www.bibliotecapleyades.net/arqueologia/esp_baalbek_1.htm#Baalbek%20-%20A%20Colossal%20Enigma](https://www.bibliotecapleyades.net/arqueologia/esp_baalbek_1.htm#Baalbek%20-%20A%20Colossal%20Enigma)
 
+There you can use as start-tag: `size="4"` and as end-tag: `</font>`
 
 
