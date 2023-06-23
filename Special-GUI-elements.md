@@ -10,9 +10,14 @@ This translates as: Child-links with either sub1 OR sub2 OR sub3 will be exclude
 
 
 # Freqs: alternative frequency-counting
+This alternative counting  (FKW-version >= 0.79) is usefull in cases where many similar words are grouped as different ones, for example: computer, Computer, computers and Computers are all separately frequency-counted under Normal counting.
+
 The following values can be chosen:
-* Normal counting (default value) in which neither letter-case nor tailing characters are grouped.
-* All lower case in which all letters are converted to lower-case and thus a single grouping arises.
+* Normal counting, (default value) in which neither letter-case nor tailing characters are grouped.
+* All lower case, in which all letters are converted to lower-case and thus a single grouping arises.
+* Clip tailing -s, in which the last word-letter is clipped if it is an s, thus creating a grouping of singular and plural words for the English language.
+* L.case + clipping, in which both upper options are combined two create a single grouping.
+
 
 
 
