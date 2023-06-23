@@ -21,7 +21,7 @@ The following values can be chosen:
 # Expert-boxes for special contents-listing
 Normally, the third column contains the contents-list generated from the header-tag h1, h2, h3 etc. However, some websites - like bibliotecapleyades.net - use alternative headers. To create an alternative contents-list you can enter custom-tags for start- and end-positions. 
 
-As an example we can take:
+As an example we can take the following (a website with information on history either fake or real, for the reader to decide):
 [https://www.bibliotecapleyades.net/esp_baalbek.htm](https://www.bibliotecapleyades.net/esp_baalbek.htm)
 
 There you can use as start-tag: `size="4"` and as end-tag: `</font>`
