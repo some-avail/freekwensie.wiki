@@ -26,4 +26,4 @@ As an example we can take:
 
 There you can use as start-tag: `size="4"` and as end-tag: `</font>`
 
-
+After that, hit the profile-button, and the alternative headers are generated.
