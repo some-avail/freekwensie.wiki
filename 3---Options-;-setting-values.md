@@ -10,6 +10,12 @@ varname___value___here is the description___val1,,val2,,val3
 
 The value-list is often not used and thus omitted. It is advised to use lower case letters, so that no doubts about that can arise.
 
-# clarification of some special options
+## Clarification of some special options
 
-freq-word-length___3___the minimal length of words used for frequency-count___
+* freq-word-length___3___the minimal length of words used for frequency-count___
+  
+  The number 3 is assuming that you have noise-words generated; otherwise a more sensible number would be >= 7, or you get words like "the" "this" "that" and so on.
+
+* port-number 5200 is used for production (end-user usage), and 5180 for development (by the programmer).
+
+
