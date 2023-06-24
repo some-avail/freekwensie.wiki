@@ -4,9 +4,10 @@ In the options-file alternative values for quite some variables can be set, if d
 Per line there are four fields related to the option:
 Name, value, description and value-list.
 
-The fields are separated by a triple underscore-sign, so one gets:
+The fields are separated by a triple underscore-sign, so one gets something like this:
 varname___value___here is the description___val1,,val2,,val3
-Please normally use lower case letters
+
+It is advised to use lower case letters.
 
 
 
