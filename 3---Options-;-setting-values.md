@@ -12,11 +12,11 @@ The value-list is often not used and thus omitted. It is advised to use lower ca
 
 ## Clarification of some special options
 
+* port-number 5200 is used for production (end-user usage), and 5180 for development (by the programmer).
+
 * freq-word-length___3___the minimal length of words used for frequency-count___
   
   The number 3 is assuming that you have noise-words generated; otherwise a more sensible number would be >= 7, or you get words like "the" "this" "that" and so on.
-
-* port-number 5200 is used for production (end-user usage), and 5180 for development (by the programmer).
 
 * max-content-items___15___the number of items in the content-list___
 
@@ -25,3 +25,12 @@ The value-list is often not used and thus omitted. It is advised to use lower ca
 * max-header-items___15___the number of items in the header-list___
 
   This applies when the expert-fields are NOT filled in, the third column shows the default header-extraction, like h1, h2, h3 etc.
+
+* subs-not-in-childlinks___none___exclude these substrings from the child-links___bing.com,,qwant,,youtube,,jpg,,jpeg,,svg,,microsoft,,mp3,,mp4
+
+  The value-list above has the same effect as the exclude-box in the grapical user-interface (GUI).
+
+* max_short_items___18___maximal number of short items of intro-text___
+
+  The introtext holds a short summary of the website-texts. Sometimes however, a lot of short mini-items shown first, like for example a menu or so. In that case max_short_items maximizes the number of short items; that is, the first longer line is being searched and the introtext continues from there.
+
