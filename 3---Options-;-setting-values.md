@@ -18,4 +18,10 @@ The value-list is often not used and thus omitted. It is advised to use lower ca
 
 * port-number 5200 is used for production (end-user usage), and 5180 for development (by the programmer).
 
+* max-content-items___15___the number of items in the content-list___
 
+  This applies when the expert-fields are filled in, the third column shows the customized content.
+
+* max-header-items___15___the number of items in the header-list___
+
+  This applies when the expert-fields are NOT filled in, the third column shows the default header-extraction, like h1, h2, h3 etc.
