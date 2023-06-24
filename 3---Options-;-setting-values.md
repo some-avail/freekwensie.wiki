@@ -1,5 +1,5 @@
 # The options-file
-In the options-file alternative values for quite some variables can be set, if defaults are unsatisfactory. The file is named freek_settings.conf and it is a normal text-file.
+In the options-file, alternative values for quite some variables can be set, if defaults are unsatisfactory. The file is named freek_settings.conf and it is a normal text-file.
 
 The file starts with a little self-documentation, then there are option-sections for co-fitting items.
 Per option-line there are four fields related to the option:
@@ -10,3 +10,6 @@ varname___value___here is the description___val1,,val2,,val3
 
 The value-list is often not used and thus omitted. It is advised to use lower case letters, so that no doubts about that can arise.
 
+# clarification of some special options
+
+freq-word-length___3___the minimal length of words used for frequency-count___
