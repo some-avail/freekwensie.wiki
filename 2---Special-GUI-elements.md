@@ -1,3 +1,9 @@
+# Picklists
+From 0.82 upward, some text-boxes have been upgraded to picklists; this goes for the paste-box and the expert-fields.
+ * the picklists are populated from the respective files in the folder "lists", which you can customize with your own weblinks.
+ * list-options can be shown by clearing the box and then arrow-down to show and pick the options.
+
+
 # Include / exclude child-links
 
 When retrieving child-links from a website, an additional filter can be set. The Include-box holds substrings from which the child-link must contain at least one. The subs are separated by a double comma, like: substring1,,substring2
