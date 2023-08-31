@@ -1,6 +1,8 @@
 # The options-file (freek_settings.conf)
 In the options-file, alternative values for quite some variables can be set, if defaults are unsatisfactory. The file is named freek_settings.conf and it is a normal text-file.
 
+[View the options-file, named: freek_settings.conf](https://github.com/some-avail/freekwensie/blob/main/mostfiles/freek_settings.conf)
+
 The file starts with a little self-documentation, then there are option-sections for co-fitting items.
 Per option-line there are four fields related to the option:
 Name, value, description and value-list.
@@ -11,11 +13,14 @@ varname___value___here is the description___val1,,val2,,val3
 The value-list is often not used and thus omitted. It is advised to use lower case letters, so that no doubts about that can arise.
 The current option-file can be viewed here:
 
-[Options-file, named: freek_settings.conf](https://github.com/some-avail/freekwensie/blob/main/mostfiles/freek_settings.conf)
 
 ## Clarification of some special options
 
 * port-number 5200 is used for production (end-user usage), and 5180 for development (by the programmer).
+
+* ```pastebox-default___https://www.qwant.com/?&t=web&q=___the default weblink for the pastebox___```
+
+  The default weblink / parentlink is usually a search-engine. Since Bing has been a bit buggy lately Qwant has been set as the new default. Just a few search-engines can be parsed, most are not parsable. They may be parsable with different parameters which I still have to investigate.
 
 * freq-word-length___3___the minimal length of words used for frequency-count___
   
